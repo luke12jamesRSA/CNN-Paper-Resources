@@ -1,0 +1,6 @@
+data/raw/
+data/processed/*.npz
+__pycache__/
+.DS_Store
+.claude/
+.venv/

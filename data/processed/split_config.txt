@@ -1,0 +1,8 @@
+window=2048
+train_stride=1024
+val_mode=time
+val_frac=0.2
+val_load_rule=(test_load+2)%4 (val_mode=load only)
+leaky_seed=492
+leaky_test_frac=0.2
+normalisation=per-window z-score
